@@ -81,3 +81,30 @@ export const IconPlay = (p: P) => (
     <path d="M20.4 10.6c.8.4.8 1.6 0 2.1l-3.6 2.7L13.4 12l3.4-3.4 3.6 2Z" fill="#FFD500" />
   </svg>
 );
+export const IconPackage = (p: P) => (
+  <Base {...p}><path d="m21 8-9-5-9 5v8l9 5 9-5Z" /><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5" /></Base>
+);
+export const IconDoor = (p: P) => (
+  <Base {...p}><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17M3 21h18" /><circle cx="15" cy="12" r="1" /></Base>
+);
+export const IconCalendar = (p: P) => (
+  <Base {...p}><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M8 3v4M16 3v4M3 10h18" /></Base>
+);
+export const IconVote = (p: P) => (
+  <Base {...p}><path d="m9 12 2 2 4-4" /><path d="M5 7h14l-1 13H6Z" /><path d="M8 7V4h8v3" /></Base>
+);
+export const IconClock = (p: P) => (
+  <Base {...p}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></Base>
+);
+export const IconChart = (p: P) => (
+  <Base {...p}><path d="M3 3v18h18" /><path d="m7 15 4-4 3 3 5-6" /></Base>
+);
+export const IconLock = (p: P) => (
+  <Base {...p}><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></Base>
+);
+export const IconPlus = (p: P) => (
+  <Base {...p}><path d="M12 5v14M5 12h14" /></Base>
+);
+export const IconWave = (p: P) => (
+  <Base {...p}><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0" /></Base>
+);
